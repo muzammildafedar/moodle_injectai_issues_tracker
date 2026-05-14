@@ -1,16 +1,24 @@
 # moodle_injectai_issues_tracker
 
-Moodle plugin for AI-powered issue tracking and reporting.
+Moodle InjectAI plugin for issue tracking and reporting.
 
 ---
 
-## Create an Issue
+## 🛠 Create an Issue
 
-When reporting an issue, please use the following template.
+### **Issue Title**
+`[Short, descriptive summary]`
 
----
+### **Description**
+* **Actual Behavior:** 
+* **Expected Behavior:** 
+* **Steps to Reproduce:**
+    1. 
+    2. 
+    3. 
 
-### Issue Title
-
+### **Technical Context**
+* **Moodle Version:** 
+* **Error Logs:**
 ```text
-Short and descriptive issue title
+Paste logs here
